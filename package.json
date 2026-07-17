@@ -41,7 +41,7 @@
     "url": "https://digitalbazaar.com"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "bugs": {
     "url": "https://github.com/digitalbazaar/mocha-w3c-interop-reporter/issues"
