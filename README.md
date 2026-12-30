@@ -50,6 +50,11 @@ describe('Matrix Test', function() {
 
 ```
 
+For a skipped test, set `this.test.cell.skipReason` before calling
+`this.skip()` to display the `notImplemented`, `accessDenied` or `timeout`
+mark in the matrix. The test still counts as skipped. Missing or unknown
+reasons keep the pending mark. Use `cell.skipMessage` for explanatory text.
+
 A helpers file can be specified to add project specific helpers to report templates:
 
 ```js
